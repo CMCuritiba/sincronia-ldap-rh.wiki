@@ -1,0 +1,1 @@
+Criar um protótipo localmente para testar a tecnologia a ser utilizada e validar a implementação
